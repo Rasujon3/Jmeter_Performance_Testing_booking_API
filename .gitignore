@@ -1,1 +1,3 @@
-./jmx_file
+/jmx_file
+config.bat
+node_modules
